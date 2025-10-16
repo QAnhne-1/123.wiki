@@ -1,13 +1,13 @@
-Xây dựng ứng dụng web đầu tiên với Laravel Mục tiêu học tập Hiểu cách tạo một dự án Laravel mới.
+III.	User story III
 
-Nắm được cấu trúc thư mục của Laravel và vai trò của các thành phần chính.
+Migration Model Table
+Migration là cách quản lý thay đổi cấu trúc cơ sở dữ liệu (tạo bảng, thêm cột, đổi tên, xoá...).
+Để theo dõi lịch sử migration, framework thường dùng một bảng đặc biệt trong database, gọi là migration table hoặc schema migrations table.
+Bảng này không chứa dữ liệu nghiệp vụ, mà chỉ lưu metadata về việc DB đã chạy migration nào rồi, giúp framework:
+Biết cần chạy migration nào tiếp theo.
+Tránh chạy lại migration đã áp dụng.
+Đồng bộ code và database.
+Code
+Tạo file migration:
+php artisan make:migration create_migrations_table
 
-Biết cách tạo Route, Controller và View đầu tiên.
-
-Sử dụng Blade Template để hiển thị dữ liệu ra giao diện.
-
-Chạy và kiểm thử ứng dụng Laravel trên máy local.
-
-Nội dung chi tiết . Tạo dự án Laravel mới
-
-Cài đặt Laravel bằng Composer:### composer create-project laravel/laravel myfirstapp
